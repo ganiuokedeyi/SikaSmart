@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head>
+<meta charset="utf-8" /><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Uk+iI3v9ph+0j9peGF0e73xlwrhB0LHedaCW2lZ/E0E=' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src 'self' https://khesfnfxnqpgrnmwhegh.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Create account · SikaSmart</title><meta name="description" content="Create a SikaSmart budgeting account." />
+<script>(function(){try{var t=localStorage.getItem('sikasmart-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@500;600;700;800&family=Schibsted+Grotesk:wght@400;500;600;700&family=Azeret+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/tokens.css" /><link rel="stylesheet" href="assets/css/shell.css" /><link rel="stylesheet" href="assets/css/ui.css" />
+<meta name="author" content="Okedeyi Ganiu" />
+<meta name="theme-color" content="#071A2E" />
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="SikaSmart" />
+<meta property="og:title" content="SikaSmart" />
+<meta property="og:description" content="SikaSmart helps you track your income and spending, plan budgets, and save towards your goals, with Naira first." />
+<meta property="og:image" content="assets/img/share-preview.png" />
+<meta name="twitter:card" content="summary_large_image" />
+</head><body><main class="auth"><section class="auth__form">
+<a class="brand" href="login.html" aria-label="SikaSmart"><span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand__word">SikaSmart</span></a>
+<div><h1 style="font-size:var(--text-2xl);letter-spacing:-.03em;margin-bottom:var(--s-2)">Start budgeting with clarity</h1><p class="soft" style="font-size:var(--text-sm)">Already have an account? <a href="login.html" style="color:var(--accent-text);font-weight:600">Sign in</a>.</p></div>
+<form class="grid" style="gap:var(--s-4)" data-auth="signup">
+<div class="field"><label for="signup-name">Your name</label><input class="input" id="signup-name" name="name" autocomplete="name" placeholder="Your name" required /></div>
+<div class="field"><label for="signup-email">Email address</label><input class="input" id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required /></div>
+<div class="field"><label for="signup-password">Password</label><input class="input" id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required /></div>
+<div class="field"><label for="signup-confirm">Confirm password</label><input class="input" id="signup-confirm" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Repeat your password" required /></div>
+<button class="btn btn--primary" type="submit" style="height:42px">Create account</button><p data-form-message hidden role="status" style="font-size:var(--text-sm);margin:0"></p>
+</form><p class="muted" style="font-size:var(--text-xs)">After this, you’ll pick the currencies you use and start adding your money.</p><p class="muted" style="font-size:var(--text-xs)">SikaSmart · Built by Okedeyi Ganiu</p>
+</section><aside class="auth__aside auth__aside--light"><img class="auth__shot" src="assets/img/auth-preview-light.png" alt="A preview of the SikaSmart dashboard in the light theme" width="1324" height="599" /><blockquote class="auth__quote">“Money is a good servant but a bad master. Learn to control your spending, live within your means, save consistently and invest wisely. It is not how much money you make that determines your financial future, but how well you manage what you earn.”
+      <span style="display:block;margin-top:var(--s-3);font-size:var(--text-sm);font-weight:500;opacity:.7">— P.T. Barnum</span></blockquote></aside></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous" defer></script><script src="assets/js/supabase-client.js" defer></script><script src="assets/js/auth.js" defer></script></body></html>

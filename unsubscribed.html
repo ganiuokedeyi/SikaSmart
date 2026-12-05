@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" /><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/HNwZyJp1RRe2uZR3tL1RcgTXyZPOzHSNZTH73og8r8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SikaSmart · Email settings</title>
+<meta name="description" content="Your SikaSmart email settings." />
+<meta name="robots" content="noindex" />
+<meta name="author" content="Okedeyi Ganiu" />
+<meta name="theme-color" content="#071A2E" />
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="SikaSmart" />
+<meta property="og:title" content="SikaSmart" />
+<meta property="og:description" content="SikaSmart helps you track your income and spending, plan budgets, and save towards your goals, with Naira first." />
+<meta property="og:image" content="assets/img/share-preview.png" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('sikasmart-theme');
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@500;600;700;800&family=Schibsted+Grotesk:wght@400;500;600;700&family=Azeret+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="assets/css/tokens.css" />
+<link rel="stylesheet" href="assets/css/shell.css" />
+<link rel="stylesheet" href="assets/css/ui.css" />
+<link rel="stylesheet" href="assets/css/welcome.css" />
+</head>
+<body>
+<header class="lp-top">
+  <div class="lp-wrap lp-top__in">
+    <a class="brand" href="welcome.html" aria-label="SikaSmart home">
+      <span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand__word">SikaSmart</span>
+    </a>
+  </div>
+</header>
+
+<main class="lp-wrap lp-hero">
+  <div data-result="ok" hidden>
+    <h1 style="font-size:var(--text-3xl)">You are unsubscribed.</h1>
+    <p class="lp-lead">We will not send you that email again. You can turn emails back on any time in SikaSmart, under Settings &gt; Profile &gt; Notifications.</p>
+  </div>
+  <div data-result="bad" hidden>
+    <h1 style="font-size:var(--text-3xl)">That link did not work.</h1>
+    <p class="lp-lead">The link may be old or damaged. You can turn emails off yourself in SikaSmart, under Settings &gt; Profile &gt; Notifications.</p>
+  </div>
+  <div class="lp-actions">
+    <a class="btn btn--primary lp-btn" href="dashboard.html">Open SikaSmart</a>
+  </div>
+</main>
+
+<script src="assets/js/unsubscribed.js" defer></script>
+</body>
+</html>

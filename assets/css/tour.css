@@ -1,0 +1,45 @@
+/* SikaSmart - tour.css
+   The first-visit guided tour. Uses the app's own colours, fonts, radii and buttons,
+   so it follows the light and dark themes. Nothing here changes any existing screen. */
+
+.tour { position: fixed; inset: 0; z-index: calc(var(--z-toast) + 10); }
+.tour__shield { position: absolute; inset: 0; }
+.tour--nospot .tour__shield { background: rgba(4, 8, 14, 0.66); }
+
+.tour__spot {
+  position: absolute;
+  border-radius: var(--r-lg);
+  box-shadow: 0 0 0 2px var(--accent), 0 0 0 9999px rgba(4, 8, 14, 0.66);
+  pointer-events: none;
+  transition: top var(--dur) var(--ease), left var(--dur) var(--ease),
+              width var(--dur) var(--ease), height var(--dur) var(--ease);
+}
+.tour--nospot .tour__spot { display: none; }
+
+.tour__card {
+  position: absolute;
+  width: min(340px, calc(100vw - 24px));
+  padding: var(--s-4) var(--s-5);
+  background: var(--surface-2);
+  color: var(--fg);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-lg);
+  outline: none;
+}
+.tour__count { margin: 0 0 var(--s-2); }
+.tour__title { margin: 0 0 var(--s-2); font-family: var(--font-display); font-size: var(--text-md); line-height: 1.25; }
+.tour__text { margin: 0 0 var(--s-4); color: var(--fg-soft); font-size: var(--text-sm); line-height: 1.5; }
+.tour__actions { display: flex; align-items: center; gap: var(--s-2); }
+.tour__spacer { flex: 1; }
+
+/* Phones: the card is docked to the top or bottom edge, full width. */
+@media (max-width: 640px) {
+  .tour__card { left: 12px; right: 12px; width: auto; }
+  .tour__card--top { top: max(12px, env(safe-area-inset-top, 0px)); }
+  .tour__card--bottom { bottom: max(12px, env(safe-area-inset-bottom, 0px)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tour__spot { transition: none; }
+}

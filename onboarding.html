@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head>
+<meta charset="utf-8" /><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Uk+iI3v9ph+0j9peGF0e73xlwrhB0LHedaCW2lZ/E0E=' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src 'self' https://khesfnfxnqpgrnmwhegh.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Set up SikaSmart</title><meta name="description" content="Set up your SikaSmart budgeting workspace." />
+<script>(function(){try{var t=localStorage.getItem('sikasmart-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@500;600;700;800&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/tokens.css" /><link rel="stylesheet" href="assets/css/shell.css" /><link rel="stylesheet" href="assets/css/ui.css" />
+<meta name="author" content="Okedeyi Ganiu" />
+<meta name="theme-color" content="#071A2E" />
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="SikaSmart" />
+<meta property="og:title" content="SikaSmart" />
+<meta property="og:description" content="SikaSmart helps you track your income and spending, plan budgets, and save towards your goals, with Naira first." />
+<meta property="og:image" content="assets/img/share-preview.png" />
+<meta name="twitter:card" content="summary_large_image" />
+</head><body><main class="auth"><section class="auth__form">
+<a class="brand" href="login.html" aria-label="SikaSmart"><span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand__word">SikaSmart</span></a>
+<div><p class="eyebrow">Step 1 of 1</p><h1 style="font-size:var(--text-2xl);letter-spacing:-.03em;margin-bottom:var(--s-2)">Welcome, <span data-user-name>there</span></h1><p class="soft" style="font-size:var(--text-sm)">Tell us which currencies you use. You can change these later.</p></div>
+<form class="grid" style="gap:var(--s-5)" data-auth="onboarding"><div class="field"><label for="base-currency">Primary currency</label><select class="input" id="base-currency" name="baseCurrency"><option value="NGN">Nigerian Naira (₦)</option><option value="USD">US Dollar ($)</option><option value="GBP">British Pound (£)</option><option value="EUR">Euro (€)</option></select><span class="hint">Budgets and dashboard totals will use this currency.</span></div>
+<fieldset style="border:0;padding:0;margin:0"><legend style="font-size:var(--text-sm);font-weight:600;margin-bottom:var(--s-3)">Currencies you want to track</legend><div class="grid grid--2" style="gap:var(--s-3)"><label class="btn btn--ghost" style="justify-content:flex-start"><input class="check" type="checkbox" name="currencies" value="NGN" checked /> Nigerian Naira</label><label class="btn btn--ghost" style="justify-content:flex-start"><input class="check" type="checkbox" name="currencies" value="USD" /> US Dollar</label><label class="btn btn--ghost" style="justify-content:flex-start"><input class="check" type="checkbox" name="currencies" value="GBP" /> British Pound</label><label class="btn btn--ghost" style="justify-content:flex-start"><input class="check" type="checkbox" name="currencies" value="EUR" /> Euro</label></div></fieldset>
+<button class="btn btn--primary" type="submit" style="height:42px">Finish setup</button><p data-form-message hidden role="status" style="font-size:var(--text-sm);margin:0"></p></form>
+</section><aside class="auth__aside auth__aside--light"><img class="auth__shot" src="assets/img/auth-preview-reports.png" alt="A preview of the SikaSmart Reports page with income and spending charts" width="1352" height="599" /><blockquote class="auth__quote">Start with the currencies that reflect your real life. Add or remove currencies whenever your needs change.</blockquote></aside></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous" defer></script><script src="assets/js/supabase-client.js" defer></script><script src="assets/js/auth.js" defer></script></body></html>

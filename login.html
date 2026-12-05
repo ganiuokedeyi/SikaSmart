@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" /><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/HNwZyJp1RRe2uZR3tL1RcgTXyZPOzHSNZTH73og8r8=' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src 'self' https://khesfnfxnqpgrnmwhegh.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sign in · SikaSmart</title>
+<meta name="description" content="Sign in to SikaSmart, your personal budgeting workspace." />
+
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('sikasmart-theme');
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@500;600;700;800&family=Schibsted+Grotesk:wght@400;500;600;700&family=Azeret+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="assets/css/tokens.css" />
+<link rel="stylesheet" href="assets/css/shell.css" />
+<link rel="stylesheet" href="assets/css/ui.css" />
+<meta name="author" content="Okedeyi Ganiu" />
+<meta name="theme-color" content="#071A2E" />
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="SikaSmart" />
+<meta property="og:title" content="SikaSmart" />
+<meta property="og:description" content="SikaSmart helps you track your income and spending, plan budgets, and save towards your goals, with Naira first." />
+<meta property="og:image" content="assets/img/share-preview.png" />
+<meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+
+<main class="auth">
+
+  <section class="auth__form">
+    <a class="brand" href="dashboard.html" aria-label="SikaSmart — go to dashboard">
+      <span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand__word">SikaSmart</span>
+    </a>
+
+    <div>
+      <h1 style="font-size:var(--text-2xl);letter-spacing:-0.03em;margin-bottom:var(--s-2)">Sign in to SikaSmart</h1>
+      <p class="soft" style="font-size:var(--text-sm)">
+        No account yet? <a href="signup.html" style="color:var(--accent-text);font-weight:600">Create your SikaSmart account</a>.
+      </p>
+    </div>
+
+    <form class="grid" style="gap:var(--s-4)" data-auth="login">
+      <div class="field">
+        <label for="l-email">Email address</label>
+        <input class="input" id="l-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+      </div>
+
+      <div class="field">
+        <label for="l-pass">Password</label>
+        <input class="input" id="l-pass" name="password" type="password" autocomplete="current-password" placeholder="••••••••••" required />
+        <span class="hint"><a href="forgot-password.html" style="color:var(--fg-mute)">Forgot your password?</a></span>
+      </div>
+
+      <label style="display:flex;align-items:center;gap:var(--s-3);font-size:var(--text-sm);color:var(--fg-soft)">
+        <input class="check" type="checkbox" checked />
+        Keep me signed in for 30 days
+      </label>
+
+      <button class="btn btn--primary" type="submit" style="height:42px">Sign in</button>
+      <p data-form-message hidden role="alert" style="font-size:var(--text-sm);margin:0"></p>
+    </form>
+
+    <p class="muted" style="font-size:var(--text-xs)">
+      Your account is protected by secure sign-in. Your password is never stored in this browser.
+    </p>
+    <p class="muted" style="font-size:var(--text-xs)">SikaSmart · Built by Okedeyi Ganiu</p>
+  </section>
+
+  <aside class="auth__aside auth__aside--dark">
+    <img class="auth__shot" src="assets/img/auth-preview-dark.png" alt="A preview of the SikaSmart dashboard in the dark theme" width="1354" height="590" fetchpriority="high" />
+
+    <blockquote class="auth__quote">
+      “Too many people spend money they haven’t earned, to buy things they don’t want, to impress people they don’t like.”
+      <span style="display:block;margin-top:var(--s-3);font-size:var(--text-sm);font-weight:500;opacity:.7">— Will Rogers</span>
+    </blockquote>
+
+    <div class="auth__proof">
+      <div><p class="num">₦</p><p class="label">Naira first</p></div>
+      <div><p class="num">4</p><p class="label">Currencies</p></div>
+      <div><p class="num">1</p><p class="label">Clear view</p></div>
+    </div>
+  </aside>
+
+</main>
+
+<div class="toasts" aria-live="polite"></div>
+
+<script src="assets/js/app.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous" defer></script><script src="assets/js/supabase-client.js" defer></script><script src="assets/js/auth.js" defer></script>
+</body>
+</html>

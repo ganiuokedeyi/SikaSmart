@@ -1,0 +1,30 @@
+/* SikaSmart - welcome.css: the public front page. Uses the existing design tokens only. */
+.lp-wrap { width: min(1080px, 100% - 2 * var(--s-5)); margin-inline: auto; }
+.lp-top { border-bottom: 1px solid var(--hairline); background: var(--canvas); position: sticky; top: 0; z-index: 5; }
+.lp-top__in { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); min-height: var(--topbar-h); }
+.lp-top__nav { display: flex; gap: var(--s-2); }
+.lp-hero { padding: clamp(48px, 10vw, 112px) 0 clamp(40px, 7vw, 80px); }
+.lp-hero h1 { font-size: clamp(2.25rem, 7vw, 4rem); letter-spacing: -0.04em; line-height: 1.05; max-width: 14ch; margin-bottom: var(--s-4); }
+.lp-lead { font-size: var(--text-lg); color: var(--fg-soft); max-width: 40rem; line-height: 1.55; margin-bottom: var(--s-5); }
+.lp-actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-5); }
+.lp-hero .lp-actions { margin-top: 0; }
+.lp-btn { height: 44px; padding-inline: var(--s-5); }
+.lp-section { padding: clamp(32px, 6vw, 64px) 0; border-top: 1px solid var(--hairline); }
+.lp-section h2 { font-size: var(--text-2xl); letter-spacing: -0.03em; margin-bottom: var(--s-5); }
+.lp-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.lp-card { padding: var(--s-5); background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--r-lg); }
+.lp-card h3 { font-size: var(--text-md); margin-bottom: var(--s-2); }
+.lp-card p, .lp-step p { color: var(--fg-soft); font-size: var(--text-sm); line-height: 1.55; margin: 0; }
+.lp-note { margin-top: var(--s-5); color: var(--fg-soft); font-size: var(--text-sm); }
+.lp-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.lp-step { display: flex; gap: var(--s-4); align-items: flex-start; }
+.lp-step h3 { font-size: var(--text-md); margin-bottom: var(--s-1); }
+.lp-step__n { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: var(--r-pill); background: var(--accent-wash); border: 1px solid var(--accent-line); color: var(--accent-text); font-family: var(--font-display); font-weight: 700; }
+.lp-maker { display: grid; gap: var(--s-7, 48px); grid-template-columns: minmax(0, 340px) 1fr; align-items: center; }
+.lp-maker__photo { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: var(--r-lg); background: var(--surface-2); border: 1px solid var(--hairline); }
+.lp-role { color: var(--accent-text) !important; font-weight: 600; font-size: var(--text-sm) !important; margin: calc(-1 * var(--s-3)) 0 var(--s-4) !important; }
+.lp-actions--tight { margin-top: var(--s-5); }
+.lp-maker p { color: var(--fg-soft); line-height: 1.65; max-width: 44rem; margin-bottom: var(--s-4); }
+.lp-contact p { color: var(--fg-soft); max-width: 36rem; }
+.lp-foot { border-top: 1px solid var(--hairline); padding: var(--s-5) 0 var(--s-6); color: var(--fg-mute); font-size: var(--text-xs); }
+@media (max-width: 640px) { .lp-maker { grid-template-columns: 1fr; } .lp-maker__photo { max-width: 280px; margin-inline: auto; } .lp-top__nav .btn--ghost { display: none; } }
